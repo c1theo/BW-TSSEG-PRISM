@@ -1,0 +1,1023 @@
+{
+  "benchmark": "Official 75-Dataset TSSB Time-Series Segmentation Benchmark (Ermshaus, Schafer & Leser, DAMI 2023)",
+  "source_url": "https://raw.githubusercontent.com/ermshaua/time-series-segmentation-benchmark/main/tssb/datasets",
+  "desc_file": "tssb_raw/desc.txt",
+  "desc_sha256": "edcfa27e821c3a83017a717993e79c9eb6b30d2a5b9f2d2598a41c215e4bb5e9",
+  "desc_bytes": 2164,
+  "n_datasets": 75,
+  "total_points": 359497,
+  "total_true_cps": 190,
+  "dataset_order": [
+    "Adiac",
+    "ArrowHead",
+    "Beef",
+    "BeetleFly",
+    "BirdChicken",
+    "Car",
+    "CBF",
+    "Chinatown",
+    "ChlorineConcentration",
+    "CinCECGTorso",
+    "Coffee",
+    "Computers",
+    "CricketX",
+    "CricketY",
+    "CricketZ",
+    "Crop",
+    "DiatomSizeReduction",
+    "DistalPhalanxOutlineAgeGroup",
+    "DistalPhalanxTW",
+    "DodgerLoopDay",
+    "ECG200",
+    "ECGFiveDays",
+    "EOGHorizontalSignal",
+    "EOGVerticalSignal",
+    "FaceAll",
+    "FaceFour",
+    "FacesUCR",
+    "FiftyWords",
+    "Fish",
+    "FreezerRegularTrain",
+    "Ham",
+    "Herring",
+    "GunPoint",
+    "Haptics",
+    "InlineSkate",
+    "InsectWingbeatSound",
+    "ItalyPowerDemand",
+    "LargeKitchenAppliances",
+    "Lightning2",
+    "Lightning7",
+    "Mallat",
+    "Meat",
+    "MedicalImages",
+    "MelbournePedestrian",
+    "MiddlePhalanxOutlineAgeGroup",
+    "MiddlePhalanxOutlineCorrect",
+    "MiddlePhalanxTW",
+    "MoteStrain",
+    "NonInvasiveFetalECGThorax1",
+    "NonInvasiveFetalECGThorax2",
+    "OliveOil",
+    "OSULeaf",
+    "Plane",
+    "ProximalPhalanxOutlineAgeGroup",
+    "ProximalPhalanxOutlineCorrect",
+    "ProximalPhalanxTW",
+    "ShapesAll",
+    "ShapeletSim",
+    "SonyAIBORobotSurface1",
+    "SonyAIBORobotSurface2",
+    "Strawberry",
+    "SwedishLeaf",
+    "Symbols",
+    "SyntheticControl",
+    "ToeSegmentation1",
+    "ToeSegmentation2",
+    "Trace",
+    "TwoLeadECG",
+    "UMD",
+    "UWaveGestureLibraryAll",
+    "UWaveGestureLibraryX",
+    "UWaveGestureLibraryY",
+    "UWaveGestureLibraryZ",
+    "WordSynonyms",
+    "Yoga"
+  ],
+  "datasets": {
+    "Adiac": {
+      "file": "tssb_raw/Adiac.txt",
+      "sha256": "f047195642117b79752b70a93257342d6e3937d231301065345be330a445545a",
+      "bytes": 13422,
+      "length": 1408,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        572,
+        1012,
+        1232
+      ]
+    },
+    "ArrowHead": {
+      "file": "tssb_raw/ArrowHead.txt",
+      "sha256": "66301da848daba5cc1593597a56d235f2a3e0cb4407cc4f5eab919b9bfe6f60f",
+      "bytes": 14276,
+      "length": 1506,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        753
+      ]
+    },
+    "Beef": {
+      "file": "tssb_raw/Beef.txt",
+      "sha256": "35aa1b91d74681c1d79d64fe67d2f5184ed90a549227a5402af436374dc404f1",
+      "bytes": 13303,
+      "length": 1410,
+      "official_window_size": 50,
+      "n_true_cps": 1,
+      "true_cps": [
+        705
+      ]
+    },
+    "BeetleFly": {
+      "file": "tssb_raw/BeetleFly.txt",
+      "sha256": "f1caf66753b0b0308b39dac4dec3c4de3a88f32a70dd9875a1eaa8be027d9192",
+      "bytes": 24355,
+      "length": 2560,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        1280
+      ]
+    },
+    "BirdChicken": {
+      "file": "tssb_raw/BirdChicken.txt",
+      "sha256": "d75e9c029920af4df595d8001b1589c5b49517b982d91c68d18ef69932707699",
+      "bytes": 24348,
+      "length": 2560,
+      "official_window_size": 20,
+      "n_true_cps": 1,
+      "true_cps": [
+        1280
+      ]
+    },
+    "Car": {
+      "file": "tssb_raw/Car.txt",
+      "sha256": "5c3d323961379efe2fb0e87ae411a4e7bb55d24e0c4b433595ffe6aa4f196f95",
+      "bytes": 20543,
+      "length": 2163,
+      "official_window_size": 20,
+      "n_true_cps": 3,
+      "true_cps": [
+        577,
+        1154,
+        1550
+      ]
+    },
+    "CBF": {
+      "file": "tssb_raw/CBF.txt",
+      "sha256": "19ae44c0e400dd30cc4c4bb64cbba55b01ea6890949e51fe005778693b9c89f7",
+      "bytes": 9168,
+      "length": 960,
+      "official_window_size": 20,
+      "n_true_cps": 2,
+      "true_cps": [
+        384,
+        704
+      ]
+    },
+    "Chinatown": {
+      "file": "tssb_raw/Chinatown.txt",
+      "sha256": "f1c75f9d6b1115166753df421fd3c4626b35a9bfa1d2a21413fc1f5f7f948204",
+      "bytes": 2283,
+      "length": 240,
+      "official_window_size": 10,
+      "n_true_cps": 0,
+      "true_cps": []
+    },
+    "ChlorineConcentration": {
+      "file": "tssb_raw/ChlorineConcentration.txt",
+      "sha256": "50bbbb9184bf820a1897c076e03929bf20bd7b8aaa934931e7d09c0f45d0a7ab",
+      "bytes": 75230,
+      "length": 7801,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        2365
+      ]
+    },
+    "CinCECGTorso": {
+      "file": "tssb_raw/CinCECGTorso.txt",
+      "sha256": "94dd4ed91fb7b88b3db7138f1ed5ce3511d46342c3b8f2eeb997b1ff25687544",
+      "bytes": 68059,
+      "length": 7169,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        2663,
+        5121
+      ]
+    },
+    "Coffee": {
+      "file": "tssb_raw/Coffee.txt",
+      "sha256": "5bc87c2eeb0c3abff72ec9e623237602a8ce90f14883e03eb0471f64cbf3849c",
+      "bytes": 9428,
+      "length": 1000,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        500
+      ]
+    },
+    "Computers": {
+      "file": "tssb_raw/Computers.txt",
+      "sha256": "18880c984543dcf1266082c26a0efee54780284bf1b1e01e79e5d8dd9d944071",
+      "bytes": 109870,
+      "length": 11250,
+      "official_window_size": 50,
+      "n_true_cps": 1,
+      "true_cps": [
+        5625
+      ]
+    },
+    "CricketX": {
+      "file": "tssb_raw/CricketX.txt",
+      "sha256": "0c13a97d89843d7af99c85baf66137298a9b0d559b032e1e2635a1a27059e7c9",
+      "bytes": 29508,
+      "length": 3092,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        712,
+        1293,
+        1930,
+        2586
+      ]
+    },
+    "CricketY": {
+      "file": "tssb_raw/CricketY.txt",
+      "sha256": "60653e612324b25f18ef2881b40c2ca3abf2586e447dbb0263b001a0900c0524",
+      "bytes": 28965,
+      "length": 3074,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        525,
+        1162,
+        1837,
+        2399
+      ]
+    },
+    "CricketZ": {
+      "file": "tssb_raw/CricketZ.txt",
+      "sha256": "01ccd033e1acab46db26b461301be775216b0c1287c1dd6d71d2984c20610d4d",
+      "bytes": 25922,
+      "length": 2717,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        600,
+        1106,
+        1574,
+        2174
+      ]
+    },
+    "Crop": {
+      "file": "tssb_raw/Crop.txt",
+      "sha256": "369c98f50d8d002e88e362108d3ffcaba3fa52886a3519c6980b4ece23a463d0",
+      "bytes": 198025,
+      "length": 20700,
+      "official_window_size": 10,
+      "n_true_cps": 8,
+      "true_cps": [
+        1725,
+        3450,
+        5175,
+        8625,
+        12075,
+        15525,
+        17250,
+        18975
+      ]
+    },
+    "DiatomSizeReduction": {
+      "file": "tssb_raw/DiatomSizeReduction.txt",
+      "sha256": "88dc7b2e84ba4accbe6bc1fcc71145635b5570146c586725d3184f645028a250",
+      "bytes": 12329,
+      "length": 1293,
+      "official_window_size": 20,
+      "n_true_cps": 2,
+      "true_cps": [
+        517,
+        948
+      ]
+    },
+    "DistalPhalanxOutlineAgeGroup": {
+      "file": "tssb_raw/DistalPhalanxOutlineAgeGroup.txt",
+      "sha256": "fd9979014bf7ded6529d29e74dfc2b539ac5007b03b1793c4de9bca90c7e3518",
+      "bytes": 13704,
+      "length": 1430,
+      "official_window_size": 50,
+      "n_true_cps": 1,
+      "true_cps": [
+        300
+      ]
+    },
+    "DistalPhalanxTW": {
+      "file": "tssb_raw/DistalPhalanxTW.txt",
+      "sha256": "ab93d63ab7e9e6f7ce690db36374b4202a8fa3147abe8c9d5ce26958077657b4",
+      "bytes": 24629,
+      "length": 2580,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        580,
+        2220
+      ]
+    },
+    "DodgerLoopDay": {
+      "file": "tssb_raw/DodgerLoopDay.txt",
+      "sha256": "2ab2f2b6c1112e73fa0b48996f0bc1eaf052621aa4851066a59579fe0acb4ee5",
+      "bytes": 32900,
+      "length": 3456,
+      "official_window_size": 20,
+      "n_true_cps": 0,
+      "true_cps": []
+    },
+    "ECG200": {
+      "file": "tssb_raw/ECG200.txt",
+      "sha256": "1e98d67478360ff1ee80c6bfe1437cdc747427b58a2c6abe803baa6e567dc9d4",
+      "bytes": 22552,
+      "length": 2400,
+      "official_window_size": 20,
+      "n_true_cps": 1,
+      "true_cps": [
+        744
+      ]
+    },
+    "ECGFiveDays": {
+      "file": "tssb_raw/ECGFiveDays.txt",
+      "sha256": "c6d1551aae560813f0c6da503490d6c99c1889205a42711af6fa1d98e2faab22",
+      "bytes": 7477,
+      "length": 782,
+      "official_window_size": 20,
+      "n_true_cps": 1,
+      "true_cps": [
+        476
+      ]
+    },
+    "EOGHorizontalSignal": {
+      "file": "tssb_raw/EOGHorizontalSignal.txt",
+      "sha256": "e53cc8f78a19953661568432cd09389a5e5f695e7403f47fa5248ffb1c5a81b6",
+      "bytes": 48785,
+      "length": 5155,
+      "official_window_size": 20,
+      "n_true_cps": 3,
+      "true_cps": [
+        1406,
+        2812,
+        4218
+      ]
+    },
+    "EOGVerticalSignal": {
+      "file": "tssb_raw/EOGVerticalSignal.txt",
+      "sha256": "06a842a0240f6f194974e509f1e7f6af7b6971429b3d31ea7e8f1a9a35ca10e5",
+      "bytes": 76369,
+      "length": 8014,
+      "official_window_size": 20,
+      "n_true_cps": 5,
+      "true_cps": [
+        1406,
+        2812,
+        3749,
+        5155,
+        6608
+      ]
+    },
+    "FaceAll": {
+      "file": "tssb_raw/FaceAll.txt",
+      "sha256": "d137c579673ab722188ca73757b44d774b6874ebd2c5330455027bb0e3ac9582",
+      "bytes": 87301,
+      "length": 9170,
+      "official_window_size": 10,
+      "n_true_cps": 6,
+      "true_cps": [
+        1310,
+        2620,
+        3930,
+        5240,
+        6550,
+        7860
+      ]
+    },
+    "FaceFour": {
+      "file": "tssb_raw/FaceFour.txt",
+      "sha256": "736e85321a82805d70bc3b3118858982632865028a7d957b6c8103bd4153c94d",
+      "bytes": 80324,
+      "length": 8400,
+      "official_window_size": 50,
+      "n_true_cps": 3,
+      "true_cps": [
+        2800,
+        5600,
+        6650
+      ]
+    },
+    "FacesUCR": {
+      "file": "tssb_raw/FacesUCR.txt",
+      "sha256": "b37828860fdd6b5ef0f5dd1469fabe07fbfae96b843475112c9107558bd3a847",
+      "bytes": 61694,
+      "length": 6483,
+      "official_window_size": 20,
+      "n_true_cps": 6,
+      "true_cps": [
+        851,
+        1637,
+        2292,
+        3733,
+        4715,
+        5566
+      ]
+    },
+    "FiftyWords": {
+      "file": "tssb_raw/FiftyWords.txt",
+      "sha256": "92c0ca558174efebeecc4d43b306ecd10d350e9843bdb04c18033a3041f26475",
+      "bytes": 50074,
+      "length": 5196,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        1755,
+        3408,
+        4521
+      ]
+    },
+    "Fish": {
+      "file": "tssb_raw/Fish.txt",
+      "sha256": "8fcf157e21e0272fe71fff97c7fbf7d1d934d84bfd624d27acb616cdbc071768",
+      "bytes": 96497,
+      "length": 10124,
+      "official_window_size": 10,
+      "n_true_cps": 6,
+      "true_cps": [
+        1504,
+        2950,
+        4570,
+        5785,
+        7058,
+        8504
+      ]
+    },
+    "FreezerRegularTrain": {
+      "file": "tssb_raw/FreezerRegularTrain.txt",
+      "sha256": "be25df8ae67d3c7b8e62d165a67fe8658b8ef0c4d2d6d8299bc04ebc9903d4f7",
+      "bytes": 105333,
+      "length": 11286,
+      "official_window_size": 20,
+      "n_true_cps": 3,
+      "true_cps": [
+        2257,
+        4514,
+        7900
+      ]
+    },
+    "Ham": {
+      "file": "tssb_raw/Ham.txt",
+      "sha256": "e5c80f41d27b89c7c961e7f472aeaf9af844d05ce857585bdee671f99fb8f5e4",
+      "bytes": 56854,
+      "length": 5870,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        1400,
+        2935,
+        4335
+      ]
+    },
+    "Herring": {
+      "file": "tssb_raw/Herring.txt",
+      "sha256": "aace173b677ac2df719e016c5fd591c590866c6ca0086927f1b3d81d30c2c8cc",
+      "bytes": 47624,
+      "length": 4992,
+      "official_window_size": 10,
+      "n_true_cps": 0,
+      "true_cps": []
+    },
+    "GunPoint": {
+      "file": "tssb_raw/GunPoint.txt",
+      "sha256": "52f8820406ec9730bf68d4b7bc6e8636bc75a6e5fe19a73e8dea8c0d390faef4",
+      "bytes": 17941,
+      "length": 1875,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        900
+      ]
+    },
+    "Haptics": {
+      "file": "tssb_raw/Haptics.txt",
+      "sha256": "bf9f0c07f9f761d452fea135718cd6b35c9f3aec031a9b86559ddb8cc3d7c6a5",
+      "bytes": 55954,
+      "length": 5868,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        1228,
+        3548
+      ]
+    },
+    "InlineSkate": {
+      "file": "tssb_raw/InlineSkate.txt",
+      "sha256": "db27d59ceb493dfb325b7912d3c9323fafd7bd4b2aacc69578f30533e133efcc",
+      "bytes": 46490,
+      "length": 4821,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        1058,
+        2704
+      ]
+    },
+    "InsectWingbeatSound": {
+      "file": "tssb_raw/InsectWingbeatSound.txt",
+      "sha256": "1a1a340afc93ad14319d2a2c6b6b32bd931de0ffaa674194aca31594f9ce03be",
+      "bytes": 12463,
+      "length": 1280,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        320,
+        640,
+        960
+      ]
+    },
+    "ItalyPowerDemand": {
+      "file": "tssb_raw/ItalyPowerDemand.txt",
+      "sha256": "db422e3b78231abfee3a1859fa464b21d028e90709651578c0db30ff8fe6b175",
+      "bytes": 15198,
+      "length": 1608,
+      "official_window_size": 20,
+      "n_true_cps": 1,
+      "true_cps": [
+        816
+      ]
+    },
+    "LargeKitchenAppliances": {
+      "file": "tssb_raw/LargeKitchenAppliances.txt",
+      "sha256": "9f5de45fbc3042736981bd20f6b0b32ce821c9ecafbfff17d885434f738d7fac",
+      "bytes": 83384,
+      "length": 8436,
+      "official_window_size": 100,
+      "n_true_cps": 2,
+      "true_cps": [
+        2812,
+        5624
+      ]
+    },
+    "Lightning2": {
+      "file": "tssb_raw/Lightning2.txt",
+      "sha256": "a8f85b3bc4bef60f0499622156b51de3563d000f505a91b6f020030078e5924b",
+      "bytes": 11582,
+      "length": 1194,
+      "official_window_size": 20,
+      "n_true_cps": 1,
+      "true_cps": [
+        398
+      ]
+    },
+    "Lightning7": {
+      "file": "tssb_raw/Lightning7.txt",
+      "sha256": "7423673f015c91c11d0e180b9b0c8efff4f14d878d526956b3ac35e14c5b32bc",
+      "bytes": 63358,
+      "length": 6539,
+      "official_window_size": 50,
+      "n_true_cps": 4,
+      "true_cps": [
+        1276,
+        2552,
+        3828,
+        5742
+      ]
+    },
+    "Mallat": {
+      "file": "tssb_raw/Mallat.txt",
+      "sha256": "d2da8b3273fc439c9c277568fe53d38793d45f006b25c6a859f3953325331297",
+      "bytes": 37959,
+      "length": 3968,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        768,
+        1792,
+        2560
+      ]
+    },
+    "Meat": {
+      "file": "tssb_raw/Meat.txt",
+      "sha256": "cd26be8528e350385e51bd0411572c1f5052e03367021fb2b0dfbca571bff1ce",
+      "bytes": 32760,
+      "length": 3360,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        1120,
+        2240
+      ]
+    },
+    "MedicalImages": {
+      "file": "tssb_raw/MedicalImages.txt",
+      "sha256": "4b61fb648a4302f05d41a83df12d0901aba601fd304a67c874a63305b021b1b8",
+      "bytes": 24146,
+      "length": 2474,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        1732
+      ]
+    },
+    "MelbournePedestrian": {
+      "file": "tssb_raw/MelbournePedestrian.txt",
+      "sha256": "bf78729663522c84557c0cead35b7541db563da5db612cdb9e7a972dc9e807ff",
+      "bytes": 46714,
+      "length": 4896,
+      "official_window_size": 10,
+      "n_true_cps": 6,
+      "true_cps": [
+        576,
+        1152,
+        2016,
+        2592,
+        3168,
+        4032
+      ]
+    },
+    "MiddlePhalanxOutlineAgeGroup": {
+      "file": "tssb_raw/MiddlePhalanxOutlineAgeGroup.txt",
+      "sha256": "0ce121709b6386712d43b6cff882cbf79fbc0d691e30ce46d3e37fb22a77e3d7",
+      "bytes": 98426,
+      "length": 10312,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        880,
+        2608,
+        6400,
+        7720
+      ]
+    },
+    "MiddlePhalanxOutlineCorrect": {
+      "file": "tssb_raw/MiddlePhalanxOutlineCorrect.txt",
+      "sha256": "c159964ebae5d690e5e6f06bc8ec9506f8d30d92dab5b086b27ba2e5254b4a3b",
+      "bytes": 75778,
+      "length": 7940,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        1060,
+        3000,
+        4060
+      ]
+    },
+    "MiddlePhalanxTW": {
+      "file": "tssb_raw/MiddlePhalanxTW.txt",
+      "sha256": "6cbe8244efac74d82219e2742712139e581667be30dd8b43be6667e7331479c4",
+      "bytes": 64230,
+      "length": 6720,
+      "official_window_size": 10,
+      "n_true_cps": 0,
+      "true_cps": []
+    },
+    "MoteStrain": {
+      "file": "tssb_raw/MoteStrain.txt",
+      "sha256": "3699130f501477e4630cfec9c84305bda80726c7162c740131104b7de3949d5a",
+      "bytes": 15921,
+      "length": 1680,
+      "official_window_size": 50,
+      "n_true_cps": 1,
+      "true_cps": [
+        840
+      ]
+    },
+    "NonInvasiveFetalECGThorax1": {
+      "file": "tssb_raw/NonInvasiveFetalECGThorax1.txt",
+      "sha256": "398e0477a1d42d6c11f005d332ade8a25d78a934006b171fc932a3631c3cc333",
+      "bytes": 119447,
+      "length": 12420,
+      "official_window_size": 20,
+      "n_true_cps": 5,
+      "true_cps": [
+        1687,
+        4124,
+        6233,
+        8108,
+        10358
+      ]
+    },
+    "NonInvasiveFetalECGThorax2": {
+      "file": "tssb_raw/NonInvasiveFetalECGThorax2.txt",
+      "sha256": "daa40c3b6b803b07963aaac3b6652918b967adaf39b66e60ca0656f3e35e136e",
+      "bytes": 135895,
+      "length": 14107,
+      "official_window_size": 20,
+      "n_true_cps": 6,
+      "true_cps": [
+        1687,
+        4124,
+        6233,
+        8108,
+        10358,
+        12420
+      ]
+    },
+    "OliveOil": {
+      "file": "tssb_raw/OliveOil.txt",
+      "sha256": "77fb3554f8302b66eb70ae3475d39e67bd41d63e1df44915366a8eae892ca3d1",
+      "bytes": 71238,
+      "length": 7410,
+      "official_window_size": 50,
+      "n_true_cps": 2,
+      "true_cps": [
+        1425,
+        3705
+      ]
+    },
+    "OSULeaf": {
+      "file": "tssb_raw/OSULeaf.txt",
+      "sha256": "c756bc8922f19aa151daa02fbfd00b333056be1d8038a5b90da85dc3202fe1d1",
+      "bytes": 19777,
+      "length": 2080,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        907,
+        1680
+      ]
+    },
+    "Plane": {
+      "file": "tssb_raw/Plane.txt",
+      "sha256": "80cfcbd612ad645c83b4dfd26f8f14c69e3de75f2af758051d2c7e96ac68aaef",
+      "bytes": 36014,
+      "length": 3780,
+      "official_window_size": 10,
+      "n_true_cps": 6,
+      "true_cps": [
+        540,
+        1044,
+        1368,
+        1944,
+        2412,
+        3060
+      ]
+    },
+    "ProximalPhalanxOutlineAgeGroup": {
+      "file": "tssb_raw/ProximalPhalanxOutlineAgeGroup.txt",
+      "sha256": "3d2b4222ff0abe73ea0c25dd954b4d99698d0d4cedc111ce82984bec4542784e",
+      "bytes": 38059,
+      "length": 4000,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        720,
+        2110
+      ]
+    },
+    "ProximalPhalanxOutlineCorrect": {
+      "file": "tssb_raw/ProximalPhalanxOutlineCorrect.txt",
+      "sha256": "75089067a4a5ddcb278ea122ba19114e8fd2ac64586f99f33a9167fcafd3ad9e",
+      "bytes": 56999,
+      "length": 6000,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        776,
+        3212,
+        4376
+      ]
+    },
+    "ProximalPhalanxTW": {
+      "file": "tssb_raw/ProximalPhalanxTW.txt",
+      "sha256": "97d350370ce77915b62889111f7014b291322f35d147a30978a1284557db2e46",
+      "bytes": 38204,
+      "length": 4000,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        320,
+        2500,
+        3660
+      ]
+    },
+    "ShapesAll": {
+      "file": "tssb_raw/ShapesAll.txt",
+      "sha256": "87fe7050cff72922f618f6edfdec836104b3e6d28d988263fee2fe5dddfdf1fd",
+      "bytes": 60480,
+      "length": 6400,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        1280,
+        2560,
+        3840,
+        5120
+      ]
+    },
+    "ShapeletSim": {
+      "file": "tssb_raw/ShapeletSim.txt",
+      "sha256": "c835d0a31fbd5569b1cf5ab4379e4b37f40054f83fbc0df54852840292196f9e",
+      "bytes": 23769,
+      "length": 2500,
+      "official_window_size": 50,
+      "n_true_cps": 0,
+      "true_cps": []
+    },
+    "SonyAIBORobotSurface1": {
+      "file": "tssb_raw/SonyAIBORobotSurface1.txt",
+      "sha256": "7c451be0b4f9691eb0921012c377e6fd529d2b75c5bcbaf142aa256dcacc2be5",
+      "bytes": 13209,
+      "length": 1400,
+      "official_window_size": 20,
+      "n_true_cps": 1,
+      "true_cps": [
+        420
+      ]
+    },
+    "SonyAIBORobotSurface2": {
+      "file": "tssb_raw/SonyAIBORobotSurface2.txt",
+      "sha256": "b39aedbdae0ac6daf41ffa2c0ff596feb967b14c01dbfb25a78f83c45164d2e2",
+      "bytes": 16707,
+      "length": 1755,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        715
+      ]
+    },
+    "Strawberry": {
+      "file": "tssb_raw/Strawberry.txt",
+      "sha256": "6451e5ba1f0299747069842ee863f7795a1eaf5bcc2f00700a11263a6d54216d",
+      "bytes": 56692,
+      "length": 5947,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        804,
+        2250,
+        3054
+      ]
+    },
+    "SwedishLeaf": {
+      "file": "tssb_raw/SwedishLeaf.txt",
+      "sha256": "5a3ccc9e9d65c3c1967f3b860b4624f2f7ad456de9d276c67e0d24d52894673b",
+      "bytes": 41496,
+      "length": 4352,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        928,
+        2080,
+        3200
+      ]
+    },
+    "Symbols": {
+      "file": "tssb_raw/Symbols.txt",
+      "sha256": "26d5f16ce2657179d04d8affb7fe49471c45f8720a041e70030ecd7d4cfdfc6f",
+      "bytes": 17926,
+      "length": 1889,
+      "official_window_size": 10,
+      "n_true_cps": 3,
+      "true_cps": [
+        796,
+        1293,
+        1591
+      ]
+    },
+    "SyntheticControl": {
+      "file": "tssb_raw/SyntheticControl.txt",
+      "sha256": "d35ce26fbb2afde90e5cf1970568834de89db7478b96f89ecc62ded16c671cae",
+      "bytes": 35588,
+      "length": 3750,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        750,
+        1500,
+        2250,
+        3000
+      ]
+    },
+    "ToeSegmentation1": {
+      "file": "tssb_raw/ToeSegmentation1.txt",
+      "sha256": "985cc8244726dbb73c8e7b8b04c8cd9d6ecde3ba4d0affbc6c1bedbd3695f9fb",
+      "bytes": 26539,
+      "length": 2770,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        1385
+      ]
+    },
+    "ToeSegmentation2": {
+      "file": "tssb_raw/ToeSegmentation2.txt",
+      "sha256": "0330226c6b1b3739fc026c99d32e7dcb4445b7dce1fb5c4d0e8de41ecce42629",
+      "bytes": 29594,
+      "length": 3086,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        1543
+      ]
+    },
+    "Trace": {
+      "file": "tssb_raw/Trace.txt",
+      "sha256": "331a691056622fb83ab812a64d587222816e92aedd6dcd8fa2205968287227de",
+      "bytes": 47410,
+      "length": 5086,
+      "official_window_size": 50,
+      "n_true_cps": 2,
+      "true_cps": [
+        1443,
+        2955
+      ]
+    },
+    "TwoLeadECG": {
+      "file": "tssb_raw/TwoLeadECG.txt",
+      "sha256": "5ecd8df861090523830c8708adb8c1dfd45e8d18e47f3e29153d3d6e6c07aaa2",
+      "bytes": 4441,
+      "length": 471,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        246
+      ]
+    },
+    "UMD": {
+      "file": "tssb_raw/UMD.txt",
+      "sha256": "87a51d60022eac0b6ccc159f629721ef6b56fb701148d9fb499adef9a1dd75c7",
+      "bytes": 17015,
+      "length": 1800,
+      "official_window_size": 10,
+      "n_true_cps": 0,
+      "true_cps": []
+    },
+    "UWaveGestureLibraryAll": {
+      "file": "tssb_raw/UWaveGestureLibraryAll.txt",
+      "sha256": "fcd2c128fde018b17b1211c4d8df2ea4381767ab26411cfd8314fdd4317e9be6",
+      "bytes": 80398,
+      "length": 8459,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        1801,
+        3395,
+        4960,
+        6584
+      ]
+    },
+    "UWaveGestureLibraryX": {
+      "file": "tssb_raw/UWaveGestureLibraryX.txt",
+      "sha256": "c9da7a3d5b77b8d51fb358d1e38b0f9d4b5ad46af23ab11be9feda9ede0644c2",
+      "bytes": 26808,
+      "length": 2818,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        600,
+        1131,
+        1652,
+        2193
+      ]
+    },
+    "UWaveGestureLibraryY": {
+      "file": "tssb_raw/UWaveGestureLibraryY.txt",
+      "sha256": "87f78494a36066f344d913d8a82e559ab452c8d828a58599ab666f473eb5a2d7",
+      "bytes": 26782,
+      "length": 2818,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        600,
+        1131,
+        1652,
+        2193
+      ]
+    },
+    "UWaveGestureLibraryZ": {
+      "file": "tssb_raw/UWaveGestureLibraryZ.txt",
+      "sha256": "b9740450ab369b8198435c7f8f4313f93f3c9d1aa1dd3973ff4aa54f5cb55125",
+      "bytes": 26773,
+      "length": 2818,
+      "official_window_size": 10,
+      "n_true_cps": 4,
+      "true_cps": [
+        600,
+        1131,
+        1652,
+        2193
+      ]
+    },
+    "WordSynonyms": {
+      "file": "tssb_raw/WordSynonyms.txt",
+      "sha256": "12ae8f7939249e8dfbb53cf6c042c49b091ba79e4bfe369027819ec7733f3e82",
+      "bytes": 23089,
+      "length": 2395,
+      "official_window_size": 10,
+      "n_true_cps": 2,
+      "true_cps": [
+        202,
+        2227
+      ]
+    },
+    "Yoga": {
+      "file": "tssb_raw/Yoga.txt",
+      "sha256": "140362068cb21ef0f7837d59dd38c1847eda08e828deab0422590ae51f8bfae5",
+      "bytes": 151611,
+      "length": 15974,
+      "official_window_size": 10,
+      "n_true_cps": 1,
+      "true_cps": [
+        7295
+      ]
+    }
+  }
+}
